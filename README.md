@@ -19,8 +19,6 @@ Open, Done and Superseded items are not listed; they are files in this folder.
 
 ### In Progress
 
-- [YP-001 — Building blocks and runtime views of the SPLE Platform in yanga-project](yp-001.md)
-
 ### Blocked
 
 ### Ready
