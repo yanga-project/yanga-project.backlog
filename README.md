@@ -25,8 +25,6 @@ Open, Done and Superseded items are not listed; they are files in this folder.
 
 ### Ready
 
-- [YP-002 — Variant report shows integrations and verification results, and merges no results for containers](yp-002.md)
-
 ---
 
 ## Notes
