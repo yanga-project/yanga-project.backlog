@@ -10,7 +10,7 @@ The backlog of yanga-project: work that spans its repositories, one file per ite
 ## Status Legend
 
 - **In Progress** - someone works on it
-- **Blocked** - waits for the owner's answer under the item's Questions
+- **Impeded** - a flag, not a status: waits for the owner, the reason is under the item's Questions; also listed under its status
 - **Ready** - agreed and free to start, highest priority first
 
 Open, Done and Superseded items are not listed; they are files in this folder.
@@ -19,7 +19,7 @@ Open, Done and Superseded items are not listed; they are files in this folder.
 
 ### In Progress
 
-### Blocked
+### Impeded
 
 ### Ready
 
